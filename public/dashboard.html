@@ -1,0 +1,50 @@
+<!-- public/dashboard.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - BlogVerse</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <h1>BlogVerse</h1>
+    </div>
+    <nav>
+      <a href="create-blog.html" class="nav-btn">Create Blog</a>
+      <a href="/logout" class="nav-btn">Logout</a>
+      <button id="themeToggle">🌓</button>
+    </nav>
+  </header>
+  
+  <main class="container">
+    <h2>Welcome to your Dashboard</h2>
+    <div class="dashboard-stats">
+      <div class="stat-card">
+        <h3>Your Blogs</h3>
+        <p id="blogCount">0</p>
+      </div>
+      <div class="stat-card">
+        <h3>Total Likes</h3>
+        <p id="likeCount">0</p>
+      </div>
+      <div class="stat-card">
+        <h3>Comments</h3>
+        <p id="commentCount">0</p>
+      </div>
+    </div>
+    
+    <section class="my-blogs">
+      <h2>My Blogs</h2>
+      <div class="blog-list" id="myBlogsList">
+        <!-- Blogs will be loaded here dynamically -->
+        <p class="loading">Loading your blogs...</p>
+      </div>
+    </section>
+  </main>
+  
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

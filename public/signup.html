@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Signup - BlogVerse</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script src="/js/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="logo"><h1>BlogVerse</h1></div>
+    <nav>
+      <a href="/" class="nav-btn">Home</a>
+      <a href="/login" class="nav-btn">Login</a>
+      <button id="themeToggle" aria-label="Toggle dark mode">🌓</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <form action="/signup" method="POST" class="auth-form" autocomplete="off">
+      <h2>Create Account</h2>
+      <input
+        type="text"
+        name="name"
+        id="name"
+        placeholder="Full Name"
+        required
+        autocomplete="name"
+      />
+      <input
+        type="email"
+        name="email"
+        id="email"
+        placeholder="Email"
+        required
+        autocomplete="email"
+      />
+      <input
+        type="password"
+        name="password"
+        id="password"
+        placeholder="Password"
+        required
+        autocomplete="new-password"
+      />
+      <button type="submit" class="cta-btn">Sign Up</button>
+      <p>
+        Already have an account?
+        <a href="/login">Login here</a>
+      </p>
+    </form>
+  </main>
+</body>
+</html>

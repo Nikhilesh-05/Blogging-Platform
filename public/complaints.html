@@ -1,0 +1,56 @@
+<!-- public/complaints.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Complaint Center - BlogVerse</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <h1>BlogVerse</h1>
+    </div>
+    <nav>
+      <a href="dashboard.html" class="nav-btn">Dashboard</a>
+      <a href="/logout" class="nav-btn">Logout</a>
+      <button id="themeToggle">🌓</button>
+    </nav>
+  </header>
+  
+  <main class="container">
+    <h2>Complaint Center</h2>
+    
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="new-complaint">Submit Complaint</button>
+      <button class="tab-btn" data-tab="my-complaints">My Complaints</button>
+    </div>
+    
+    <div class="tab-content active" id="new-complaint">
+      <form id="complaintForm" class="complaint-form">
+        <div class="form-group">
+          <label for="complaintSubject">Subject</label>
+          <input type="text" id="complaintSubject" name="subject" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="complaintMessage">Message</label>
+          <textarea id="complaintMessage" name="message" rows="5" required></textarea>
+        </div>
+        
+        <button type="submit" class="cta-btn">Submit Complaint</button>
+      </form>
+    </div>
+    
+    <div class="tab-content" id="my-complaints">
+      <div class="complaints-list" id="complaintsList">
+        <!-- Complaints will be loaded here dynamically -->
+        <p class="loading">Loading your complaints...</p>
+      </div>
+    </div>
+  </main>
+  
+  <script src="js/complaints.js"></script>
+</body>
+</html>
